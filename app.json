@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "مكتبة المقتدى",
+    "slug": "maktabat-almuqtada",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.maktabat.almuqtada",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.maktabat.almuqtada"
+    }
+  }
+}
